@@ -13,7 +13,6 @@
 - `portable-skills/demo-voice/references/narration-agent.md` - Portable narration guidance for ElevenLabs-style voice agents, including voice direction, script formatting, and delivery checks.
 - `portable-skills/demo-voice/references/writing-formats.md` - Portable format guidance for human-sounding posts, docs, README sections, launch notes, founder updates, and DevRel explainers.
 - `portable-skills/demo-voice/references/convex-voice-persona.md` - Portable Convex-inspired developer/product voice persona for Convex-native demos, docs, launch copy, and narration without imitating named people.
-- `.claude/skills/` - Claude skill pointer files for Convex-related project skills.
 - `index.html` - Vite HTML entry file with SEO, AEO, GEO, Open Graph, Twitter card, favicon, canonical, sitemap, and JSON-LD metadata.
 - `public/favicon.svg` - Custom SVG favicon for PromptDeck.
 - `public/favicon.png` - PNG favicon generated from the PromptDeck SVG favicon.
